@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <title>Gestion de réclamation DATA</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Gestion de réclamation DATA</h1>
+
+    <form action="send.php" method="POST" onsubmit="return envoyerReclamation();"></form>
+        <!-- Informations client -->
+        <div class="section">
+            <div class="section-title">Informations client</div>
+
+            <label>Nom</label>
+            <input type="text" id="nom" name="nom">
+
+            <label>Prénom</label>
+            <input type="text" id="prenom" name="prenom">
+
+            <label>Téléphone (8 chiffres)</label>
+            <input type="text" id="telephone" name="telephone" maxlength="8" oninput="verifierTelephone(this)">
+
+            <label>Email</label>
+            <input type="email" id="email" name="email">
+        </div>
+
+        <!-- Type d'accès -->
+        <div class="section">
+            <div class="section-title">Type d'accès</div>
+            <div class="radio-group">
+                <label><input type="radio" name="acces" value="fixe"> Fixe</label>
+                <label><input type="radio" name="acces" value="mobile"> Mobile</label>
+                <label><input type="radio" name="acces" value="data"> DATA</label>
+            </div>
+        </div>
+
+        <!-- Description -->
+        <div class="section">
+            <div class="section-title">Description de la réclamation</div>
+            <textarea id="description" name="description"></textarea>
+        </div>
+        <!-- Image -->
+        <div>
+            <h3>Ajouter une image (facultatif)</h3>
+            <input type="file" id="photo" name="photo" accept="image/*">
+        </div>
+
+
+        <!-- Position -->
+        <div class="section">
+            <div class="section-title">Position du client (facultatif)</div>
+            <input type="text" id="position" name="position" readonly>
+            <button type="button" onclick="getLocation()">Obtenir ma position</button>
+        </div>
+
+        <button class="btn-submit" type="submit">Envoyer la réclamation</button>
+    </form>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>

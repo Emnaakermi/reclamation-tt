@@ -1,0 +1,76 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Barre du haut */
+.navbar {
+    background-color: #005fa3;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 40px;
+}
+
+.logo-text {
+    color: white;
+    font-size: 22px;
+    font-weight: bold;
+}
+
+nav ul {
+    list-style: none;
+    display: flex;
+    align-items: center;
+}
+
+nav ul li {
+    margin-left: 25px;
+}
+
+nav ul li a {
+    text-decoration: none;
+    color: white;
+}
+
+/* Bouton */
+.btn-contact {
+    background-color: white;
+    color: #005fa3;
+    padding: 8px 15px;
+    border-radius: 5px;
+    font-weight: bold;
+}
+
+/* Section avec logo sur toute la page */
+.hero {
+    height: 90vh;
+    background:
+        linear-gradient(
+            rgba(0, 95, 163, 0.85),
+            rgba(0, 95, 163, 0.85)
+        ),
+        url("imgtt.png");
+
+    background-repeat: no-repeat;
+    background-position: center;
+    background-size: contain;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.hero-content h1 {
+    color: white;
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.hero-content p {
+    color: #e0e0e0;
+    font-size: 18px;
+}
