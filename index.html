@@ -2,65 +2,32 @@
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <title>Gestion de réclamation DATA</title>
-    <link rel="stylesheet" href="style.css">
+    <title>Tunisie Telecom</title>
+    <link rel="stylesheet" href="stylett.css">
 </head>
 <body>
 
-<div class="container">
-    <h1>Gestion de réclamation DATA</h1>
+    <!-- Barre de navigation -->
+    <header class="navbar">
+        <div class="logo-text">Tunisie Telecom</div>
 
-    <form action="send.php" method="POST" onsubmit="return envoyerReclamation();"></form>
-        <!-- Informations client -->
-        <div class="section">
-            <div class="section-title">Informations client</div>
+        <nav>
+            <ul>
+                <li><a href="#">Home</a></li>
+                <li><a href="#">Services</a></li>
+                <li><a href="#">Entreprise</a></li>
+                <li><a href="index.html" class="btn-contact">Saisir une réclamation</a></li>
+            </ul>
+        </nav>
+    </header>
 
-            <label>Nom</label>
-            <input type="text" id="nom" name="nom">
-
-            <label>Prénom</label>
-            <input type="text" id="prenom" name="prenom">
-
-            <label>Téléphone (8 chiffres)</label>
-            <input type="text" id="telephone" name="telephone" maxlength="8" oninput="verifierTelephone(this)">
-
-            <label>Email</label>
-            <input type="email" id="email" name="email">
+    <!-- Section principale avec logo en arrière-plan -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Bienvenue chez Tunisie Telecom</h1>
+            <p>Leader des télécommunications en Tunisie</p>
         </div>
+    </section>
 
-        <!-- Type d'accès -->
-        <div class="section">
-            <div class="section-title">Type d'accès</div>
-            <div class="radio-group">
-                <label><input type="radio" name="acces" value="fixe"> Fixe</label>
-                <label><input type="radio" name="acces" value="mobile"> Mobile</label>
-                <label><input type="radio" name="acces" value="data"> DATA</label>
-            </div>
-        </div>
-
-        <!-- Description -->
-        <div class="section">
-            <div class="section-title">Description de la réclamation</div>
-            <textarea id="description" name="description"></textarea>
-        </div>
-        <!-- Image -->
-        <div>
-            <h3>Ajouter une image (facultatif)</h3>
-            <input type="file" id="photo" name="photo" accept="image/*">
-        </div>
-
-
-        <!-- Position -->
-        <div class="section">
-            <div class="section-title">Position du client (facultatif)</div>
-            <input type="text" id="position" name="position" readonly>
-            <button type="button" onclick="getLocation()">Obtenir ma position</button>
-        </div>
-
-        <button class="btn-submit" type="submit">Envoyer la réclamation</button>
-    </form>
-</div>
-
-<script src="script.js"></script>
 </body>
 </html>
